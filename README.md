@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi 👋, I'm Ketu Vades
 
-<!--
-**ESTATE-dev813/ESTATE-dev813** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Engineer | Web Developer from Cameroon
 
-Here are some ideas to get you started:
+I build clean, useful web apps. Currently learning and building in public.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 Currently learning: JavaScript, HTML, CSS
+- 👨‍💻 All my projects are available on my profile
+- 📍 Based in Buea, Cameroon
+- 📫 How to reach me: Open an issue on any of my repos
+
+### 🛠️ Languages and Tools
+HTML | CSS | JavaScript | Git | GitHub
